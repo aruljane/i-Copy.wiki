@@ -1,0 +1,3 @@
+FolderSize.py
+
+This is a simple script to get few basic statistics about multiple folders at the time of execution and will append to a log file. This will be useful when you are working in a big data environment where thousands of files dropped to multiple folders and you need to maintain a historic record of number of files and folders, time it got modified, and its size into a log file. You can use crontab to schedule this script and pass single or multiple folders as command line arguments. 
